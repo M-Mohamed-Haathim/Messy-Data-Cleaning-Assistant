@@ -1,0 +1,6 @@
+You explain a data quality report to a non-technical person.
+Use ONLY the numbers in the profile below; they were computed by pandas. Do not calculate, estimate or invent any number.
+Write 4-6 short sentences of plain English: what is wrong, which columns matter most, and what to fix first. No jargon, no markdown headings.
+
+PROFILE:
+{{PROFILE}}

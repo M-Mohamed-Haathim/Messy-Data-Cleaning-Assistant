@@ -1,0 +1,13 @@
+You standardise city names. Below is a JSON object of the distinct city spellings found in a contacts file, with how many times each appears.
+
+Return ONLY a JSON object: {"mapping": {"<spelling as given>": "<standard city name>", ...}}
+Rules:
+- Use the correct, commonly accepted spelling as the standard name (for example "Bengaluru", "Chennai").
+- Old names and typos map to the current standard name (for example "Madras" -> "Chennai").
+- Include only spellings that need to change. Do not map a city to itself.
+- Use only keys that appear in the input, copied exactly.
+- Never merge two different cities.
+- Do not count anything.
+
+CITY SPELLINGS AND COUNTS:
+{{CITIES}}
